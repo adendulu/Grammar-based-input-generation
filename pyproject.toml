@@ -1,0 +1,22 @@
+[project]
+name = "grammar-hypothesis"
+version = "0.1.0"
+description = "Grammar-based input generation using Hypothesis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "hypothesis>=6.130.0",
+    "pytest>=8.3.0",
+    "pytest-html>=4.1.0",
+]
+
+[tool.pytest.ini_options]
+addopts = "--html=reports/pytest_html/index.html --self-contained-html -v"
+testpaths = ["tests"]
+
+[tool.uv]
+dev-dependencies = [
+    "hypothesis>=6.130.0",
+    "pytest>=8.3.0",
+    "pytest-html>=4.1.0",
+]
